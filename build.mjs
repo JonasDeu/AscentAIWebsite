@@ -57,7 +57,8 @@ const T = {
 };
 
 const REQUIRED_LEGAL = ['name', 'street', 'postalCode', 'city', 'country', 'email'];
-const missing = REQUIRED_LEGAL.filter((key) => !config.legal[key]?.trim());
+const legalText = (key, lang) => (config.legal[key]?.[lang] ?? config.legal[key] ?? '').trim();
+const missing = REQUIRED_LEGAL.filter((key) => LANGS.some((lang) => !legalText(key, lang)));
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const path = (key, lang) => `${basePath}/${SLUGS[key][lang]}`;
@@ -72,15 +73,15 @@ function playUrl(lang, placement) {
   return `https://play.google.com/store/apps/details?${params}`;
 }
 
-function legalValue(key) {
-  const value = config.legal[key]?.trim();
+function legalValue(key, lang) {
+  const value = legalText(key, lang);
   if (value) return esc(value);
   return REQUIRED_LEGAL.includes(key) ? `<mark class="todo">[${key}: site.config.json]</mark>` : '';
 }
 
 function legalBlock(lang) {
   const l = config.legal;
-  const v = legalValue;
+  const v = (key) => legalValue(key, lang);
   return [
     l.businessName && v('businessName'), v('name'), v('street'), `${v('postalCode')} ${v('city')}`, v('country'),
   ].filter(Boolean).join('<br>\n');
@@ -136,12 +137,13 @@ function lineWidget(lang) {
 }
 
 function fill(html, lang) {
-  return html.replace(/\{\{(\w+)(?::([^}]*))?\}\}/g, (all, name, arg = '') => {
+  return html.replace(/\{\{([\w-]+)(?::([^}]*))?\}\}/g, (all, name, arg = '') => {
     switch (name) {
       case 'url': if (SLUGS[arg]) return path(arg, lang); break;
       case 'asset': return asset(arg);
       case 'play': return esc(playUrl(lang, arg));
-      case 'legal': return legalValue(arg);
+      case 'legal': return legalValue(arg, lang);
+      case 'app-privacy': return esc(config.appPrivacyUrl);
       case 'address': return legalBlock(lang);
       case 'contact': return contactBlock(lang);
       case 'vat': return vatBlock(lang);
@@ -162,10 +164,11 @@ function structuredData(page, lang) {
       developer,
       {
         '@type': 'MobileApplication', '@id': id('app'), name: 'AscentAI', url: abs('home', lang),
-        description: page.description, operatingSystem: 'Android', applicationCategory: 'SportsApplication',
+        description: page.description, operatingSystem: 'Android 10 or later', applicationCategory: 'SportsApplication',
         image: `${siteUrl}/assets/img/og.jpg`, screenshot: `${siteUrl}/assets/img/split-screen.webp`,
         installUrl: `https://play.google.com/store/apps/details?id=${config.playPackage}`,
         author: { '@id': id('developer') },
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
       },
     );
   } else {

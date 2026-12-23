@@ -1,16 +1,17 @@
 {
-  "siteUrl": "https://jonasdeu.github.io/AscentAIWebsite",
+  "siteUrl": "https://ascentai.top",
   "googleSiteVerification": "",
   "bingSiteVerification": "",
   "playPackage": "com.jonasdeuchler.ascendai",
+  "appPrivacyUrl": "https://doc-hosting.flycricket.io/ascendai-privacy-policy/3b5d337c-c78b-4775-830a-aaee5b63fdec/privacy",
   "legal": {
     "name": "Jonas Deuchler",
     "businessName": "",
-    "street": "",
-    "postalCode": "",
-    "city": "",
-    "country": "",
-    "email": "",
+    "street": "Kronenstraße 30",
+    "postalCode": "76133",
+    "city": "Karlsruhe",
+    "country": { "en": "Germany", "de": "Deutschland" },
+    "email": "ascendaiapp@gmail.com",
     "phone": "",
     "vatId": ""
   }

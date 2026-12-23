@@ -2,11 +2,11 @@
 
 Website for the AscentAI climbing video analysis app, in English and German. Static HTML, hosted on GitHub Pages.
 
-## Before the first deploy
+## Impressum details
 
-Fill in `legal` in `site.config.json`: street, postal code, city, country and email. `phone`, `vatId` and `businessName` are optional. These details appear publicly in the Impressum, the privacy policy and on the contact page.
+Address and email live under `legal` in `site.config.json`. They appear publicly in the Impressum, the privacy policy and on the contact page, so update them there when they change. `phone`, `vatId` and `businessName` are optional.
 
-The deploy stops with an error while any of them are missing. The previous version of the site stays online in that case.
+The deploy stops with an error while a required detail is missing. The version already online stays up in that case.
 
 ## Build and preview
 
@@ -42,11 +42,14 @@ Every push to `main` builds and publishes the site (`.github/workflows/static.ym
 
 ## Get found on Google
 
-1. **Use a custom domain if you can.** Set it under Settings > Pages and enable "Enforce HTTPS". The next deploy uses it for all canonical links and the sitemap. On `jonasdeu.github.io/AscentAIWebsite/`, search engines ignore `robots.txt`, because they only read it at the root of a domain.
-2. **Google Search Console:** add the site as a "URL prefix" property, choose the HTML tag method, and put the code from the tag into `googleSiteVerification` in `site.config.json`. Deploy, then click Verify.
-3. Submit `sitemap.xml` in Search Console, then request indexing for the home page.
-4. **Bing Webmaster Tools** can import the verified site from Search Console.
-5. **Google Play Console:** enter the website address in the store listing's contact details, so the listing links to the site. Do not use this site's privacy page as the app's privacy policy: it only covers the website.
+1. **Google Search Console:** add `https://ascentai.top/` as a "URL prefix" property, choose the HTML tag method, and put the code from the tag into `googleSiteVerification` in `site.config.json`. Deploy, then click Verify.
+2. Submit `sitemap.xml` in Search Console, then request indexing for the home page.
+3. **Bing Webmaster Tools** can import the verified site from Search Console.
+4. **Google Play Console:** enter the website address in the store listing's contact details, so the listing links to the site. Do not use this site's privacy page as the app's privacy policy: it only covers the website.
+
+The address `https://ascentai.top` comes from Settings > Pages. If it changes there, the next deploy updates all canonical links and the sitemap.
+
+The home page also shows the Google Play rating with its date. Update that line in both `home.html` files now and then.
 
 ## See which buttons lead to installs
 
