@@ -1,0 +1,50 @@
+<!--{"title": "Climbing Metrics Explained: Entropy, Immobility, Centre of Mass", "description": "What geometric entropy, immobility ratio, centre-of-mass path and speed say about your climbing, how they are calculated, and when they mislead.", "h1": "Climbing metrics explained", "article": true, "published": "2026-12-23", "modified": "2026-12-23"}-->
+<article class="wrap prose">
+<h1>Climbing metrics explained</h1>
+{{byline}}
+<p class="lead">Sports scientists measure how fluently someone climbs with a handful of numbers. AscentAI calculates such numbers from your phone video. Here is what each one says, and what it doesn’t.</p>
+
+<h2>Centre of mass</h2>
+<p>Your centre of mass is the balance point of your whole body, usually somewhere near the hips. It is the part that has to get up the wall. Its path shows the line you climbed, including swings and detours that you barely notice while climbing.</p>
+
+<h2>Geometric entropy</h2>
+<p>Geometric entropy tells you how direct that path was. It takes the length of the path, <var>L</var>, and the length of the outline around it, <var>c</var>:</p>
+<p class="formula"><var>H</var> = ln(2<var>L</var> / <var>c</var>)</p>
+<p>For a perfectly straight line, the outline is exactly twice the path, so the result is 0. Detours, swings and going back and forth make the path longer than its outline suggests, and the value rises.</p>
+{{widget}}
+<p><strong>Lower is not always better.</strong> A route with a traverse in it has a higher value than one that goes straight up. Use it to compare attempts at the same climb. Studies also use different logarithms, so don’t compare values from different sources.</p>
+
+<h2>Immobility ratio</h2>
+<p>This is the share of the climbing time in which you hardly move. If you climb for 82.0 seconds and stand still for 57.6 of them, the ratio is 57.6 / 82.0, or about 70%.</p>
+<p>On a boulder, long pauses often mean hesitation. On a lead route they can be good tactics: shaking out at a good hold is also immobility. Look at <em>where</em> you paused before you judge the number.</p>
+
+<h2>Speed</h2>
+<p>Speed along the path shows the rhythm of a climb. Even colours mean steady movement. Sharp changes mark dynamic moves, stops and corrections. Following a single body part, such as one foot, shows whether you place it once or adjust it several times.</p>
+
+<h2>How to read them together</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th scope="col">Compared with your last attempt</th><th scope="col">Possible reading</th></tr></thead>
+<tbody>
+<tr><td>Faster, lower entropy</td><td>You know the sequence and move more directly</td></tr>
+<tr><td>Faster, higher entropy</td><td>More momentum, but also more swing to control</td></tr>
+<tr><td>Same line, more immobility</td><td>You are unsure of the next move, or you found a rest</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>What the numbers can’t tell you</h2>
+<p>A phone sees the climb from one side. Movement towards or away from the camera is hard to measure, and hidden arms or legs are estimated. The numbers also know nothing about grip strength, friction or fear. Use them to find the moment worth watching again, then <a href="{{url:technique}}">look at the video</a>.</p>
+
+<h2>Further reading</h2>
+<ul>
+<li>Rochat et al. (2020), <a href="https://doi.org/10.3389/fpsyg.2020.00249">Dynamics of Experience in a Learning Protocol: A Case Study in Climbing</a>. Follows a beginner over ten sessions using climbing time, immobility ratio, geometric entropy and jerk.</li>
+<li>Orth, Kerr, Davids and Seifert (2017), <a href="https://doi.org/10.3389/fpsyg.2017.01744">Analysis of Relations between Spatiotemporal Movement Regulation and Performance of Discrete Actions Reveals Functionality in Skilled Climbing</a>.</li>
+</ul>
+
+<aside class="cta">
+<h2>See your own numbers</h2>
+<p>AscentAI shows time, immobility and entropy next to your climbing video.</p>
+<p><a class="button" href="{{play:guide-metrics}}">Get AscentAI on Google Play</a></p>
+</aside>
+</article>

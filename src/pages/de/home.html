@@ -1,0 +1,97 @@
+<!--{"title": "AscentAI: Videoanalyse-App fürs Klettern und Bouldern", "description": "Filme dich beim Klettern und sieh, wie du dich bewegst: Körpererkennung, Weg des Körperschwerpunkts, Tempo und direkter Vergleich. App für Android.", "h1": "Videoanalyse fürs Klettern, die zeigt, wie du dich wirklich bewegst", "modified": "2026-12-23"}-->
+<section class="hero">
+<picture class="hero-photo">
+<source media="(max-width: 760px)" srcset="{{asset:img/wall-mobile.webp}}" width="1000" height="966">
+<img src="{{asset:img/wall-2000.webp}}" width="2000" height="1404" alt="Kletternde Person an einer Hallenwand mit gelb eingezeichnetem Skelett und einer cyanfarbenen Linie für den Weg des Körperschwerpunkts" fetchpriority="high">
+</picture>
+<div class="hero-text">
+<h1>Videoanalyse fürs Klettern, die zeigt, wie du dich wirklich bewegst</h1>
+<p class="lead">Filme einen Versuch. AscentAI erkennt deinen Körper, zeichnet den Weg deines Körperschwerpunkts ein und spielt zwei Versuche nebeneinander ab. So siehst du, was sich verändert hat.</p>
+<p class="actions"><a class="button" href="{{play:hero}}">AscentAI bei Google Play holen</a> <a href="{{url:technique}}">So filmst und analysierst du</a></p>
+<p class="small">Für Android. Die KI-Analyse läuft auf deinem Smartphone.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Gleicher Boulder, zwei Versuche, andere Linie</h2>
+<p class="measure">Im Splitscreen laufen beide Versuche gleichzeitig, und jede Seite zeigt ihre eigenen Werte. Hier wurde ein Boulder zweimal geklettert.</p>
+<div class="phone phone-wide"><img src="{{asset:img/split-screen.webp}}" srcset="{{asset:img/split-screen-800.webp}} 800w, {{asset:img/split-screen.webp}} 1511w" sizes="(max-width: 1100px) 92vw, 1000px" width="1511" height="708" alt="AscentAI im Splitscreen: links 7,7 Sekunden und Entropie 0,15, rechts 5,6 Sekunden und Entropie 0,20" loading="lazy"></div>
+<div class="table-scroll">
+<table class="compare">
+<thead><tr><th scope="col">Das zeigt die App</th><th scope="col" class="left">Linker Versuch</th><th scope="col" class="right">Rechter Versuch</th></tr></thead>
+<tbody>
+<tr><th scope="row">Kletterzeit</th><td>7,7 s</td><td>5,6 s</td></tr>
+<tr><th scope="row">Zeit ohne Bewegung</th><td>0,0 s</td><td>0,0 s</td></tr>
+<tr><th scope="row">Geometrische Entropie</th><td>0,15</td><td>0,20</td></tr>
+</tbody>
+</table>
+</div>
+<p class="measure">Der rechte Versuch war 2,1 Sekunden schneller, der linke nahm aber die etwas direktere Linie. In normaler Geschwindigkeit fällt das nicht auf.</p>
+</div>
+</section>
+
+<section class="wrap features" id="features">
+<h2>Das kannst du damit machen</h2>
+<div class="feature">
+<div class="phone"><img src="{{asset:img/pose-tracking.webp}}" width="660" height="1381" alt="Bouldern am Fels mit erkannten Gelenken und einem cyanfarbenen Schwerpunktweg, der nach rechts ausschwingt" loading="lazy"></div>
+<div>
+<h3>Deinen Körperschwerpunkt als Linie sehen</h3>
+<p>Die App erkennt deine Gelenke und markiert deinen geschätzten Körperschwerpunkt. Sein Weg bleibt im Video sichtbar. Ein Pendler, ein Fußrutscher oder ein Umweg wird so zu einer Linie, auf die du zeigen kannst.</p>
+<p>Für Bouldern, Lead und Speed, in der Halle und am Fels.</p>
+</div>
+</div>
+<div class="feature feature-flip">
+<div class="phone"><img src="{{asset:img/centre-of-mass.webp}}" width="660" height="1381" alt="Vorstieg in der Halle mit nach Tempo eingefärbtem Weg, 82,0 Sekunden Kletterzeit und 57,6 Sekunden ohne Bewegung" loading="lazy"></div>
+<div>
+<h3>Herausfinden, wo du langsam wirst</h3>
+<p>Der Weg ist nach Tempo eingefärbt, und du wählst, welchem Körperteil du folgst. Außerdem zählt die App die Zeit zusammen, in der du dich nicht bewegst.</p>
+<p>In dieser Vorstiegsroute waren das 57,6 von 82,0 Sekunden. <a href="{{url:metrics}}">Was die Werte bedeuten</a></p>
+</div>
+</div>
+<div class="feature">
+<div class="phone"><img src="{{asset:img/slow-motion.webp}}" width="660" height="1379" alt="Zwei Versuche am selben Sprung an einem Sandsteinblock, im Splitscreen mit einem Achtel der Geschwindigkeit" loading="lazy"></div>
+<div>
+<h3>Den Zug ansehen, bis du ihn verstehst</h3>
+<ul>
+<li>Zeitlupe bis zu 1/8 der Geschwindigkeit</li>
+<li>Bild für Bild vor- und zurückgehen</li>
+<li>Zwei Versuche im Splitscreen oder übereinandergelegt</li>
+<li>Eigene Sprachkommentare und Zeichnungen im Video</li>
+<li>Bewegungsvorschläge, zum Beispiel für mehr Hüftschwung beim Weitergreifen (experimentell)</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="wrap try">
+<h2>Wie direkt war deine Linie?</h2>
+<p class="measure">Die geometrische Entropie macht daraus eine Zahl. Sie vergleicht die Länge deines Wegs mit dem Umriss darum: Eine gerade Linie ergibt 0, jeder Umweg erhöht den Wert. Probier es hier aus.</p>
+{{widget}}
+<p><a href="{{url:metrics}}">Alle Klettermetriken erklärt</a></p>
+</section>
+
+<section class="wrap">
+<h2>Wer es wofür nutzt</h2>
+<div class="columns">
+<div><h3>Klettern und Bouldern</h3><p>Vergleiche den Versuch von heute mit dem von letzter Woche oder deine Beta mit der von Freunden. Ändere eine Sache und prüfe, ob es etwas gebracht hat.</p></div>
+<div><h3>Training und Coaching</h3><p>Sprich über das Video und zeichne hinein. Über einen sichtbaren Hüftweg redet es sich leichter als über „du hast gependelt“.</p></div>
+<div><h3>Hallen, Teams und Forschung</h3><p>Du möchtest AscentAI mit einer Gruppe nutzen oder hast eine Frage zu den Metriken? <a href="{{url:contact}}">Schreib uns</a>.</p></div>
+</div>
+</section>
+
+<section class="wrap faq">
+<h2>Fragen vor dem Installieren</h2>
+<details><summary>Gibt es eine Version fürs iPhone?</summary><p>AscentAI gibt es derzeit nur für Android.</p></details>
+<details><summary>Werden meine Videos für die Analyse hochgeladen?</summary><p>Die KI-Analyse läuft lokal auf deinem Smartphone. Welche Daten die App erhebt, steht bei Google Play im Abschnitt zur Datensicherheit.</p></details>
+<details><summary>Was kostet die App?</summary><p>Google Play zeigt den aktuellen Preis und mögliche In-App-Käufe für dein Land.</p></details>
+<details><summary>Wie genau ist die Erkennung?</summary><p>Sie ist eine Schätzung aus einer einzigen Kameraperspektive. Verdeckte Arme oder Beine und ein großer Abstand zur Kamera machen sie ungenauer. Am meisten bringt der Vergleich von Versuchen, die vom selben Platz aus gefilmt wurden.</p></details>
+<details><summary>Wie filme ich am besten?</summary><p>Mit ruhiger Kamera und so, dass dein ganzer Körper und der ganze Boulder oder die ganze Route zu sehen sind. Mehr dazu steht in der <a href="{{url:technique}}">Technikanleitung</a>.</p></details>
+</section>
+
+<section class="closing">
+<div class="wrap">
+<h2>Filme deinen nächsten Versuch</h2>
+<p><a class="button" href="{{play:closing}}">AscentAI bei Google Play holen</a></p>
+</div>
+</section>

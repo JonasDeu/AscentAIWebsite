@@ -1,0 +1,50 @@
+<!--{"title": "Klettermetriken erklärt: Entropie, Immobilität, Schwerpunkt", "description": "Was geometrische Entropie, Immobilitätsrate, Schwerpunktweg und Tempo über dein Klettern sagen, wie sie berechnet werden und wann sie täuschen.", "h1": "Klettermetriken erklärt", "article": true, "published": "2026-12-23", "modified": "2026-12-23"}-->
+<article class="wrap prose">
+<h1>Klettermetriken erklärt</h1>
+{{byline}}
+<p class="lead">Die Sportwissenschaft misst mit wenigen Zahlen, wie flüssig jemand klettert. AscentAI berechnet solche Werte aus deinem Handyvideo. Hier steht, was sie aussagen und was nicht.</p>
+
+<h2>Körperschwerpunkt</h2>
+<p>Der Körperschwerpunkt ist der Punkt, an dem dein ganzer Körper im Gleichgewicht ist. Er liegt meistens in der Nähe der Hüfte. Diesen Punkt musst du die Wand hinaufbringen. Sein Weg zeigt deine Linie, auch das Pendeln und die Umwege, die du beim Klettern kaum bemerkst.</p>
+
+<h2>Geometrische Entropie</h2>
+<p>Die geometrische Entropie sagt dir, wie direkt dieser Weg war. Sie braucht die Länge des Wegs, <var>L</var>, und die Länge des Umrisses um ihn herum, <var>c</var>:</p>
+<p class="formula"><var>H</var> = ln(2<var>L</var> / <var>c</var>)</p>
+<p>Bei einer völlig geraden Linie ist der Umriss genau doppelt so lang wie der Weg, und das Ergebnis ist 0. Umwege, Pendeln und Hin und Her machen den Weg im Verhältnis zum Umriss länger, und der Wert steigt.</p>
+{{widget}}
+<p><strong>Niedriger ist nicht immer besser.</strong> Eine Route mit Quergang hat einen höheren Wert als eine, die gerade nach oben führt. Vergleiche deshalb Versuche an derselben Route. Studien verwenden außerdem unterschiedliche Logarithmen, darum passen Werte aus verschiedenen Quellen nicht zusammen.</p>
+
+<h2>Immobilitätsrate</h2>
+<p>Das ist der Anteil der Kletterzeit, in dem du dich kaum bewegst. Wenn du 82,0 Sekunden kletterst und davon 57,6 Sekunden stillstehst, sind das 57,6 / 82,0, also etwa 70 %.</p>
+<p>Beim Bouldern bedeuten lange Pausen oft Zögern. Im Vorstieg können sie gute Taktik sein, denn auch Ausschütteln an einem guten Griff zählt als Immobilität. Sieh dir an, <em>wo</em> du pausiert hast, bevor du die Zahl bewertest.</p>
+
+<h2>Tempo</h2>
+<p>Das Tempo entlang des Wegs zeigt den Rhythmus. Gleichmäßige Farben stehen für gleichmäßige Bewegung. Starke Wechsel markieren dynamische Züge, Stopps und Korrekturen. Wenn du nur einem Körperteil folgst, zum Beispiel einem Fuß, siehst du, ob du ihn einmal setzt oder mehrmals nachbesserst.</p>
+
+<h2>Die Werte zusammen lesen</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th scope="col">Verglichen mit dem letzten Versuch</th><th scope="col">Mögliche Erklärung</th></tr></thead>
+<tbody>
+<tr><td>Schneller, niedrigere Entropie</td><td>Du kennst die Zugfolge und bewegst dich direkter</td></tr>
+<tr><td>Schneller, höhere Entropie</td><td>Mehr Schwung, aber auch mehr Pendeln, das du abfangen musst</td></tr>
+<tr><td>Gleiche Linie, mehr Immobilität</td><td>Du bist beim nächsten Zug unsicher oder hast einen Ruhepunkt gefunden</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Was die Zahlen nicht wissen</h2>
+<p>Ein Handy sieht den Boulder nur von einer Seite. Bewegungen zur Kamera hin oder von ihr weg lassen sich schlecht messen, verdeckte Arme und Beine werden geschätzt. Über Fingerkraft, Reibung oder Angst sagen die Werte nichts. Nutze sie, um den Moment zu finden, den du dir <a href="{{url:technique}}">noch einmal im Video ansehen</a> solltest.</p>
+
+<h2>Zum Weiterlesen (auf Englisch)</h2>
+<ul>
+<li>Rochat et al. (2020), <a href="https://doi.org/10.3389/fpsyg.2020.00249" hreflang="en" lang="en">Dynamics of Experience in a Learning Protocol: A Case Study in Climbing</a>. Begleitet eine Person mit wenig Klettererfahrung über zehn Einheiten und misst Kletterzeit, Immobilitätsrate, geometrische Entropie und Ruck.</li>
+<li>Orth, Kerr, Davids und Seifert (2017), <a href="https://doi.org/10.3389/fpsyg.2017.01744" hreflang="en" lang="en">Analysis of Relations between Spatiotemporal Movement Regulation and Performance of Discrete Actions Reveals Functionality in Skilled Climbing</a>.</li>
+</ul>
+
+<aside class="cta">
+<h2>Deine eigenen Werte sehen</h2>
+<p>AscentAI zeigt Zeit, Immobilität und Entropie direkt neben deinem Klettervideo.</p>
+<p><a class="button" href="{{play:guide-metrics}}">AscentAI bei Google Play holen</a></p>
+</aside>
+</article>

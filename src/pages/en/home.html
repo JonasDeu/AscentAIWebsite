@@ -1,0 +1,97 @@
+<!--{"title": "AscentAI: Climbing Video Analysis App for Android", "description": "Film your climbing and see how you moved: body tracking, centre-of-mass path, speed and side-by-side comparison. For boulder, lead and speed, on Android.", "h1": "Climbing video analysis that shows how you really moved", "modified": "2026-12-23"}-->
+<section class="hero">
+<picture class="hero-photo">
+<source media="(max-width: 760px)" srcset="{{asset:img/wall-mobile.webp}}" width="1000" height="966">
+<img src="{{asset:img/wall-2000.webp}}" width="2000" height="1404" alt="Climber on an indoor wall with a yellow tracked skeleton and a cyan line showing the path of the centre of mass" fetchpriority="high">
+</picture>
+<div class="hero-text">
+<h1>Climbing video analysis that shows how you really moved</h1>
+<p class="lead">Film an attempt. AscentAI tracks your body, draws the path of your centre of mass, and plays two attempts side by side so you can see what changed.</p>
+<p class="actions"><a class="button" href="{{play:hero}}">Get AscentAI on Google Play</a> <a href="{{url:technique}}">How to film and analyse a climb</a></p>
+<p class="small">For Android. The AI analysis runs on your phone.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Same boulder, two attempts, different line</h2>
+<p class="measure">In split screen, both attempts play together and each side shows its own numbers. This is one boulder, climbed twice.</p>
+<div class="phone phone-wide"><img src="{{asset:img/split-screen.webp}}" srcset="{{asset:img/split-screen-800.webp}} 800w, {{asset:img/split-screen.webp}} 1511w" sizes="(max-width: 1100px) 92vw, 1000px" width="1511" height="708" alt="AscentAI split screen: the left attempt took 7.7 seconds with entropy 0.15, the right attempt 5.6 seconds with entropy 0.20" loading="lazy"></div>
+<div class="table-scroll">
+<table class="compare">
+<thead><tr><th scope="col">What the app shows</th><th scope="col" class="left">Left attempt</th><th scope="col" class="right">Right attempt</th></tr></thead>
+<tbody>
+<tr><th scope="row">Climbing time</th><td>7.7 s</td><td>5.6 s</td></tr>
+<tr><th scope="row">Time without movement</th><td>0.0 s</td><td>0.0 s</td></tr>
+<tr><th scope="row">Geometric entropy</th><td>0.15</td><td>0.20</td></tr>
+</tbody>
+</table>
+</div>
+<p class="measure">The right attempt was 2.1 seconds faster, but the left one took the slightly more direct line. You would not spot that at full speed.</p>
+</div>
+</section>
+
+<section class="wrap features" id="features">
+<h2>What you can do with it</h2>
+<div class="feature">
+<div class="phone"><img src="{{asset:img/pose-tracking.webp}}" width="660" height="1381" alt="Boulderer outdoors with tracked joints and a cyan centre-of-mass path that swings out to the right" loading="lazy"></div>
+<div>
+<h3>See your centre of mass as a line</h3>
+<p>The app finds your joints and marks your estimated centre of mass. Its path stays on the video, so a swing, a cut loose or a detour becomes a line you can point at.</p>
+<p>Works for boulder, lead and speed, on plastic and on rock.</p>
+</div>
+</div>
+<div class="feature feature-flip">
+<div class="phone"><img src="{{asset:img/centre-of-mass.webp}}" width="660" height="1381" alt="Lead climber indoors with a path coloured by speed, 82.0 seconds climbing time and 57.6 seconds without movement" loading="lazy"></div>
+<div>
+<h3>Find out where you slowed down</h3>
+<p>The path is coloured by speed, and you can choose which body part to follow. The app also adds up the time you spent without moving.</p>
+<p>In this lead climb that was 57.6 of 82.0 seconds. <a href="{{url:metrics}}">What the numbers mean</a></p>
+</div>
+</div>
+<div class="feature">
+<div class="phone"><img src="{{asset:img/slow-motion.webp}}" width="660" height="1379" alt="Two attempts at the same jump on a sandstone boulder in split screen at one-eighth speed" loading="lazy"></div>
+<div>
+<h3>Replay the move until you understand it</h3>
+<ul>
+<li>Slow motion down to 1/8 speed</li>
+<li>Frame-by-frame scrubbing</li>
+<li>Split screen or overlay of two attempts</li>
+<li>Your own voice and drawings on top of the clip</li>
+<li>Movement suggestions, such as “consider using more hip momentum during reaching” (experimental)</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="wrap try">
+<h2>How direct was your line?</h2>
+<p class="measure">Geometric entropy puts a number on it. It compares the length of your path with the outline around it: a straight line scores 0, and every detour pushes it up. Try it here.</p>
+{{widget}}
+<p><a href="{{url:metrics}}">All climbing metrics explained</a></p>
+</section>
+
+<section class="wrap">
+<h2>Who uses it for what</h2>
+<div class="columns">
+<div><h3>Climbers and boulderers</h3><p>Compare today’s attempt with last week’s, or your beta with a friend’s. Change one thing and check whether it made a difference.</p></div>
+<div><h3>Coaches</h3><p>Talk over a climber’s clip and draw on it. A visible hip path is easier to discuss than “you were swinging”.</p></div>
+<div><h3>Gyms, teams and researchers</h3><p>Want to use AscentAI with a group, or have a question about the metrics? <a href="{{url:contact}}">Get in touch</a>.</p></div>
+</div>
+</section>
+
+<section class="wrap faq">
+<h2>Questions before you install</h2>
+<details><summary>Is there an iPhone version?</summary><p>AscentAI is currently available for Android only.</p></details>
+<details><summary>Are my videos uploaded for the analysis?</summary><p>The AI analysis runs locally on your phone. The Data safety section on Google Play lists what the app collects.</p></details>
+<details><summary>What does it cost?</summary><p>Google Play shows the current price and any in-app purchases for your country.</p></details>
+<details><summary>How accurate is the tracking?</summary><p>It is an estimate from a single camera. It gets less reliable when arms or legs are hidden, or when you are small in the picture. Comparing attempts filmed from the same spot gives the most useful result.</p></details>
+<details><summary>How should I film?</summary><p>Keep the camera still, with your whole body and the whole climb in the picture. The <a href="{{url:technique}}">technique guide</a> has the details.</p></details>
+</section>
+
+<section class="closing">
+<div class="wrap">
+<h2>Film your next attempt</h2>
+<p><a class="button" href="{{play:closing}}">Get AscentAI on Google Play</a></p>
+</div>
+</section>
